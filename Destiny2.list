@@ -2,6 +2,7 @@
 # AUTHOR: KIKU
 DOMAIN-SUFFIX,bungie.net
 DOMAIN-SUFFIX,destinythegame.com
+DOMAIN-SUFFIX,battleye.com
 DOMAIN-KEYWORD,bungie
 DOMAIN-KEYWORD,destiny
 DST-PORT,3074
